@@ -8,10 +8,10 @@ or text format, choose Advanced Text from the formatters list
 * Word Boundary: If checked, this field be trimmed only on a word boundary. This is guaranteed to be the maximum characters stated or less. If there are no word boundaries this could trim a field to nothing.
 * Token Replace: Run token replace on this field.
 * Filter: Filter the value of this field.
-** None: No filter.
-** Selected Text Format: Use the format that is chosen by user when he inputs the value.
-** Limit allowed HTML tags: A list of HTML tags that can be used.
-** Drupal: Filter this field by using Drupal's filters.
+  * None: No filter.
+  * Selected Text Format: Use the format that is chosen by user when he inputs the value.
+  * Limit allowed HTML tags: A list of HTML tags that can be used.
+  * Drupal: Filter this field by using Drupal's filters.
 * Allowed HTML tags (when Filter is Limit allowed HTML tags): Specify tags which should not be stripped.
 * Format (when Filter is Drupal): Drupal's filters.
 * Convert line breaks into HTML: Converts line breaks into P tag and BR tag in an intelligent fashion.
